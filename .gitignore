@@ -1,0 +1,3 @@
+# Ignore environment variable files
+Back-End/.env
+Front-End/.env
